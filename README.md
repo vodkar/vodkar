@@ -13,6 +13,7 @@
 ### My speeches
 
 [Moscow Python Meetup №96. Ускорение обработки данных на Polars.](https://www.youtube.com/watch?v=4Ip4nyg1AT8)
+[Moscow Python Meetup №105 Как вайбкодить по-сениорски](https://www.youtube.com/watch?v=OdOtzzo5XB0)
 
 ### My scientific articles
 
@@ -21,6 +22,8 @@
 [Approach to Forming Vulnerability Datasets for Fine-Tuning AI Agents](https://www.researchgate.net/publication/391605969_Approach_to_Forming_Vulnerability_Datasets_for_Fine-Tuning_AI_Agents)
 
 [ОБЗОР МЕТОДОВ ОБНАРУЖЕНИЯ УЯЗВИМОСТЕЙ В ИСХОДНОМ КОДЕ С ИСПОЛЬЗОВАНИЕМ ИИ-АГЕНТОВ](https://elibrary.ru/item.asp?id=82747644&pff=1)
+
+[Comparison of Language Models for Source Code Vulnerability Classification](https://www.researchgate.net/publication/396022439_Comparison_of_Language_Models_for_Source_Code_Vulnerability_Classification/references)
 
 ### My books collection to be read
 
