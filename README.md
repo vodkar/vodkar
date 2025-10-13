@@ -13,6 +13,7 @@
 ### My speeches
 
 [Moscow Python Meetup №96. Ускорение обработки данных на Polars.](https://www.youtube.com/watch?v=4Ip4nyg1AT8)
+
 [Moscow Python Meetup №105 Как вайбкодить по-сениорски](https://www.youtube.com/watch?v=OdOtzzo5XB0)
 
 ### My scientific articles
