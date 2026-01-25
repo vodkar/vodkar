@@ -7,8 +7,10 @@
 
 
 <a href="https://t.me/dev_stvennica">![](https://img.shields.io/badge/Telegram-FFFFFF?style=for-the-badge&logo=telegram&logoWidth=0)</a>
+<a href="https://orcid.org/0009-0003-7760-0055">![TT](https://img.shields.io/badge/orcid-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)</a>
 <a href="https://leetcode.com/vodkar/">![](https://img.shields.io/badge/LeetCode-FFFFFF?style=for-the-badge&logo=leetcode&logoWidth=0)</a>
 <a href="https://www.tiktok.com/@_vodkar">![TT](https://img.shields.io/badge/TikTok-FFFFFF?style=for-the-badge&logo=TikTok&logoWidth=0&logoColor=black)</a>
+
 
 ### My speeches
 
