@@ -28,6 +28,10 @@
 
 [Comparison of Language Models for Source Code Vulnerability Classification](https://www.researchgate.net/publication/396022439_Comparison_of_Language_Models_for_Source_Code_Vulnerability_Classification/references)
 
+[LLM4CODESEC: A FRAMEWORK FOR EVALUATING THE EFFECTIVENESS OF LARGE LANGUAGE MODELS IN SOURCE CODE VULNERABILITY DETECTION](https://www.elibrary.ru/item.asp?id=89023729)
+
+[Organizing the Educational Process Using Artificial Intelligence for Teaching Secure Programming to Undergraduate Students](https://www.researchgate.net/publication/404250973_Organizing_the_Educational_Process_Using_Artificial_Intelligence_for_Teaching_Secure_Programming_to_Undergraduate_Students)
+
 ### My books collection to be read
 
 [Books](BOOKS.md)
